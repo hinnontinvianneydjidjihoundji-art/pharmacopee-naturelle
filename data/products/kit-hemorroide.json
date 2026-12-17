@@ -1,0 +1,37 @@
+{
+  "name": "Kit hémorroïde",
+  "slug": "kit-hemorroide",
+  "price": 76000,
+  "category": "Bien-être général",
+  "type": "Kit de plantes",
+  "shortDescription": "Association de plantes traditionnellement utilisées pour accompagner le confort circulatoire et le bien-être veineux.",
+  "description": "Le Kit hémorroïde associe le Marronnier d’Inde, le Fragon (Petit-houx), le Cassis et la Vigne rouge. Ces plantes sont traditionnellement utilisées pour accompagner la circulation et le confort veineux au quotidien.",
+  "traditionalUse": "Ces plantes sont traditionnellement utilisées par voie orale dans différentes préparations destinées à accompagner le confort circulatoire et le bien-être veineux.",
+  "composition": [
+    "Marronnier d’Inde",
+    "Fragon (Petit-houx)",
+    "Cassis",
+    "Vigne rouge"
+  ],
+  "preparation": "Voie orale. Respecter les indications de préparation et d’utilisation fournies avec le kit.",
+  "precautions": "Demander conseil à un professionnel de santé avant utilisation en cas de traitement médical, de grossesse ou d’allaitement, ou en présence d’un problème de santé particulier.",
+  "image": "/images/kit-hemorroide.jpg",
+  "translations": {
+    "en": {
+      "name": "Hemorrhoid Kit",
+      "category": "General well-being",
+      "type": "Herbal kit",
+      "shortDescription": "A combination of plants traditionally used to support circulatory comfort and venous well-being.",
+      "description": "The Hemorrhoid Kit combines Horse Chestnut, Butcher’s Broom, Blackcurrant and Red Vine. These plants have traditionally been used to support circulation and everyday venous comfort.",
+      "traditionalUse": "These plants have traditionally been used orally in various preparations intended to support circulatory comfort and venous well-being.",
+      "composition": [
+        "Horse Chestnut",
+        "Butcher’s Broom",
+        "Blackcurrant",
+        "Red Vine"
+      ],
+      "preparation": "Oral use. Follow the preparation and usage instructions provided with the kit.",
+      "precautions": "Seek advice from a healthcare professional before use if you take medication, are pregnant or breastfeeding, or have a specific health condition."
+    }
+  }
+}
