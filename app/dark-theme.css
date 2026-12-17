@@ -1,0 +1,137 @@
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --green: #63b892;
+  --green2: #78c8a2;
+  --cream: #17221e;
+  --ink: #edf5f0;
+  --muted: #b3c0ba;
+  --line: #33433c;
+  --white: #101613;
+  --gold: #d8b86b;
+}
+
+html[data-theme="dark"] body {
+  background: #0d1210;
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .site-header {
+  background: rgba(13,18,16,.94);
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .desktop-nav {
+  color: #b9c8c0;
+}
+
+html[data-theme="dark"] .hero {
+  background: linear-gradient(135deg,#15221d 0%,#0d1210 65%);
+}
+
+html[data-theme="dark"] .hero h1 span,
+html[data-theme="dark"] .text-link,
+html[data-theme="dark"] .back-link,
+html[data-theme="dark"] .value-card svg {
+  color: var(--green2);
+}
+
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .trust-row,
+html[data-theme="dark"] .product-body small {
+  color: #9bb7aa;
+}
+
+html[data-theme="dark"] .hero-badge,
+html[data-theme="dark"] .btn-outline,
+html[data-theme="dark"] .btn-light,
+html[data-theme="dark"] .product-image span {
+  background: #18211d;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .category-card {
+  background: #18241f;
+  border-color: #2e4038;
+}
+
+html[data-theme="dark"] .category-card.dark {
+  background: #174c3a;
+}
+
+html[data-theme="dark"] .category-icon {
+  background: #ffffff18;
+}
+
+html[data-theme="dark"] .product-card,
+html[data-theme="dark"] .video-card,
+html[data-theme="dark"] .value-card {
+  background: #141b18;
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .testimonial-mini {
+  background: #18211d;
+}
+
+html[data-theme="dark"] .testimonial-mini p {
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .section-soft,
+html[data-theme="dark"] .page-hero {
+  background: #17221e;
+}
+
+html[data-theme="dark"] .detail-sections section {
+  background: #18211d;
+}
+
+html[data-theme="dark"] .info-box {
+  background: #2a2618;
+  border-color: #5b4d28;
+  color: #e3d39a;
+}
+
+html[data-theme="dark"] .video-placeholder {
+  background: #14241d;
+}
+
+html[data-theme="dark"] .footer {
+  background: #080d0b;
+}
+
+html[data-theme="dark"] .cta {
+  background: #174c3a;
+}
+
+html[data-theme="dark"] .theme-toggle {
+  background: #18211d;
+  color: #f0c96b;
+  border-color: #3b4b43;
+}
+
+.theme-toggle {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cbd3cd;
+  border-radius: 10px;
+  background: #fff;
+  color: #174c3a;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle {
+    transition: none;
+  }
+}
