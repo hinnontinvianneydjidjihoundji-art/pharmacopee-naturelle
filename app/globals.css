@@ -253,8 +253,5 @@ a {
   .detail-gallery img { max-height: 480px; }
 }
 
-img,video { -webkit-user-drag: none; }
-img { user-select: none; }
-.media-protected { user-select: none; -webkit-user-select: none; }
 .screen-watermark { position: fixed; inset: 0; z-index: 9999; pointer-events: none; overflow: hidden; display: grid; grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(3, 1fr); transform: rotate(-18deg) scale(1.12); opacity: .10; user-select: none; -webkit-user-select: none; }
 .screen-watermark span { display: flex; align-items: center; justify-content: center; white-space: nowrap; font-size: clamp(18px, 2.2vw, 30px); font-weight: 800; letter-spacing: 2px; color: #174c3a; text-shadow: 0 1px 2px rgba(255,255,255,.55); }
