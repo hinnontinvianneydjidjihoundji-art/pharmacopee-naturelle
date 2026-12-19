@@ -6,7 +6,6 @@ import HemorrhoidEnglishTranslation from "@/components/HemorrhoidEnglishTranslat
 import ProstateEnglishTranslation from "@/components/ProstateEnglishTranslation";
 import HypertensionEnglishTranslation from "@/components/HypertensionEnglishTranslation";
 import HypotensionEnglishTranslation from "@/components/HypotensionEnglishTranslation";
-import MediaProtection from "@/components/MediaProtection";
 import ScreenWatermark from "@/components/ScreenWatermark";
 
 export const metadata: Metadata = {
@@ -34,7 +33,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body>
         {children}
-        <MediaProtection />
         <ScreenWatermark />
         <AdditionalEnglishTranslations />
         <HemorrhoidEnglishTranslation />
