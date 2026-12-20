@@ -90,7 +90,7 @@ export const additionalProducts: Product[] = [
     traditionalUses: "Le ginseng et l’éleuthérocoque sont traditionnellement utilisés comme plantes toniques et adaptogènes. La réglisse, le romarin et l’aubépine sont traditionnellement utilisés dans différentes préparations liées à la circulation, à la vitalité et au confort cardiovasculaire. Ces usages traditionnels ne constituent pas une garantie d’efficacité médicale.",
     preparation: "Préparer les plantes selon les indications du produit. La réglisse, le romarin et l’aubépine peuvent être préparés en infusion ou décoction ; le ginseng et l’éleuthérocoque sont souvent utilisés en décoction, poudre ou gélules. Respecter les doses indiquées sur l’étiquette. La réglisse est à éviter en cas d’hypertension ou de troubles rénaux et son usage prolongé n’est pas recommandé.",
     price: 83000,
-  },,
+  },
   {
     id: "general-kit-kinkeliba",
     slug: "kit-kinkeliba",
